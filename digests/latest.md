@@ -1,4 +1,4 @@
-# LLM Frontier Digest — 2026-12-05
+# LLM Frontier Digest — 2026-12-06
 
 _Sources: 5 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN secret (paid X API plan) for reliable X coverage; Nitter fallback returned nothing) and 11 YouTube channels. Mode: raw (no API key)._
 
@@ -8,9 +8,9 @@ _Sources: 5 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN
 
 ### Lex Fridman — AI interviews
 
-- [Who will win AI race? - OpenAI, Anthropic, Google, SpaceXAI, Meta, China | Lex Fridman Podcast](https://www.youtube.com/watch?v=ydvlHMp1RSE) — 2026-12-05 21:00 UTC
-- [Should AI companies stop developing AI? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=k3VBU124NYA) — 2026-12-05 17:00 UTC
-- [Would AI kill a human? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=oB6K5eLqKXQ) — 2026-12-05 13:00 UTC
-- [Why Anthropic focused on programming | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=M3lmddzpWfs) — 2026-12-05 05:00 UTC
-- [AI dictatorship: Whoever controls AI controls the world | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=WU7KxlfrSAM) — 2026-12-05 01:00 UTC
+- [50% chance AI gains control of human civilization by 2028 | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=IXFsnJFEql8) — 2026-12-06 21:00 UTC
+- [Can AI recursively improve itself? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=1s8CfJk920g) — 2026-12-06 17:00 UTC
+- [How to avoid war with China | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=MI128bqabxo) — 2026-12-06 13:00 UTC
+- [How AI could take over US government | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=ilFTzfBDCSI) — 2026-12-06 05:00 UTC
+- [When will AI take white-collar jobs? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=1zOb-evR1wg) — 2026-12-06 01:00 UTC
 
