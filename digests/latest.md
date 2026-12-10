@@ -1,4 +1,4 @@
-# LLM Frontier Digest — 2026-12-09
+# LLM Frontier Digest — 2026-12-10
 
 _Sources: 5 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN secret (paid X API plan) for reliable X coverage; Nitter fallback returned nothing) and 11 YouTube channels. Mode: raw (no API key)._
 
@@ -6,14 +6,11 @@ _Sources: 5 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN
 
 ## YouTube
 
-### Andrej Karpathy — LLM / education
-
-- [The music of 3blue1brown](https://www.youtube.com/shorts/tJM1wvycAXg) — 2026-12-08 22:26 UTC
-
 ### Lex Fridman — AI interviews
 
-- [If AI kills all humans, how does it happen? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=MKX3kSzLhKw) — 2026-12-08 21:00 UTC
-- [AI companies are doing the most dangerous thing first | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=s0Z6qYSvBzw) — 2026-12-08 17:00 UTC
-- [How dangerous AI can hide itself | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=OPdvvVuhAkY) — 2026-12-08 13:00 UTC
-- [$1 million income to all humans by 2035 | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=hgRh7i6SDbk) — 2026-12-08 05:00 UTC
+- [Worst-case scenario for AI | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=HSlxgT_ENqM) — 2026-12-09 21:00 UTC
+- [Is there a limit to intelligence? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=5t9-aNSyfI8) — 2026-12-09 17:00 UTC
+- [Is AI the Great Filter that kills all civilizations? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=4VfgiK_wuaQ) — 2026-12-09 13:00 UTC
+- [Can AI be conscious? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=r7oBptc0TMw) — 2026-12-09 05:00 UTC
+- [Manhattan Project for AI is a dangerous idea | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=Uqae37UcOG4) — 2026-12-09 01:00 UTC
 
