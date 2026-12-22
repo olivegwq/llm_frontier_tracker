@@ -1,4 +1,4 @@
-# LLM Frontier Digest — 2026-12-21
+# LLM Frontier Digest — 2026-12-22
 
 _Sources: 5 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN secret (paid X API plan) for reliable X coverage; Nitter fallback returned nothing) and 11 YouTube channels. Mode: raw (no API key)._
 
@@ -8,9 +8,9 @@ _Sources: 5 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN
 
 ### Lex Fridman — AI interviews
 
-- [How AI will change human civilization | Anthropic Engineering & Claude Code Team and Lex Fridman](https://www.youtube.com/watch?v=OjZOXyOKvu0) — 2026-12-21 17:00 UTC
-- [100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fridman](https://www.youtube.com/watch?v=8dHMivj4wmA) — 2026-12-21 13:00 UTC
-- [Anthropic engineers are AGI-pilled | Lex Fridman](https://www.youtube.com/watch?v=zNsBKF2HLs8) — 2026-12-21 05:46 UTC
-- [What AI still can't do in programming - Claude Code creator explains | Anthropic Engineering Team](https://www.youtube.com/watch?v=37hJ8Eb8fx4) — 2026-12-21 04:46 UTC
-- [How Claude changed programming forever | Boris Cherny & Katelyn Lesse and Lex Fridman](https://www.youtube.com/watch?v=_OtRdljR4TY) — 2026-12-21 00:48 UTC
+- [Claude Code creator explains how he programs today | Anthropic Engineering Team and Lex Fridman](https://www.youtube.com/watch?v=Cj7aSNp1ITQ) — 2026-12-22 17:00 UTC
+- [Distant future of human civilization - 1000 years from now | Anthropic Engineering Team](https://www.youtube.com/watch?v=gcTMQLLCiTc) — 2026-12-22 13:00 UTC
+- [What is programming? - Claude Code creator explains | Anthropic Engineering Team and Lex Fridman](https://www.youtube.com/watch?v=Gr9V7Dn0FME) — 2026-12-22 05:00 UTC
+- [The hardest unsolved problems in human civilization | Anthropic Engineering Team and Lex Fridman](https://www.youtube.com/watch?v=Jd7iHs_TWjA) — 2026-12-22 01:00 UTC
+- [How to program with Claude Code | Anthropic Engineering Team and Lex Fridman](https://www.youtube.com/watch?v=vNAoyxIgBmg) — 2026-12-21 22:14 UTC
 
