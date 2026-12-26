@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Microsoft Research</title>
+	<atom:link href="https://www.microsoft.com/en-us/research/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.microsoft.com/en-us/research/</link>
+	<description></description>
+	<lastBuildDate>Mon, 14 Dec 2026 17:01:05 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<item>
+		<title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
+		<link>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</link>
+		
+		<dc:creator><![CDATA[Mark Russinovich]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 17:01:03 +0000</pubDate>
+				<category><![CDATA[Research Blog]]></category>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/research/?p=1194866</guid>
+
+					<description><![CDATA[<p>The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/">Small model edits can remove AI refusal behavior, but a training-based defense persists</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+		<item>
+		<title>Research Shaping the Future of AI: Microsoft at NeurIPS 2026</title>
+		<link>https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/</link>
+		
+		<dc:creator><![CDATA[Microsoft Research Team]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 02:00:19 +0000</pubDate>
+				<category><![CDATA[Research Blog]]></category>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/research/?p=1196254</guid>
+
+					<description><![CDATA[<p>Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. </p>
+<p>Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. </p>
+<p>Explore seven Microsoft papers selected for oral presentation.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/">Research Shaping the Future of AI: Microsoft at NeurIPS 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+		<item>
+		<title>Forgotten, or just hidden? Stress testing how AI models unlearn</title>
+		<link>https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</link>
+		
+		<dc:creator><![CDATA[Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 17:00:54 +0000</pubDate>
+				<category><![CDATA[Research Blog]]></category>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/research/?p=1195778</guid>
+
+					<description><![CDATA[<p>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Forgotten, or just hidden? Stress testing how AI models unlearn</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+		<item>
+		<title>Can AI help build a healthier future?</title>
+		<link>https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/</link>
+		
+		<dc:creator><![CDATA[Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 16:52:17 +0000</pubDate>
+				<category><![CDATA[Microsoft Research Podcast]]></category>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/research/?p=1194663</guid>
+
+					<description><![CDATA[<p>What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/">Can AI help build a healthier future?</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+	</channel>
+</rss>

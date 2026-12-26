@@ -23,6 +23,54 @@ class FeedEntry:
     link: str
     published: datetime
     summary: str = ""
+    authors: list[str] = dataclasses.field(default_factory=list)
+
+
+def parse_feed(content: bytes) -> list[FeedEntry]:
+    """Parse a blog feed that may be either RSS 2.0 or Atom."""
+    root = ET.fromstring(content)
+    if root.tag == f"{_ATOM}feed":
+        return parse_atom(content)
+    if root.tag == "rss":
+        return parse_rss(content)
+    raise ValueError(f"not an RSS or Atom feed (root element <{root.tag}>)")
+
+
+def parse_atom(content: bytes) -> list[FeedEntry]:
+    entries = []
+    for entry in ET.fromstring(content).findall(f"{_ATOM}entry"):
+        stamp = entry.findtext(f"{_ATOM}published") or entry.findtext(f"{_ATOM}updated")
+        try:
+            published = datetime.fromisoformat((stamp or "").strip())
+        except ValueError:
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=timezone.utc)
+        link = ""
+        for link_el in entry.findall(f"{_ATOM}link"):
+            if link_el.get("rel", "alternate") == "alternate":
+                link = link_el.get("href", "")
+                break
+        entries.append(
+            FeedEntry(
+                id=(entry.findtext(f"{_ATOM}id") or link).strip(),
+                title=_text(entry.find(f"{_ATOM}title")),
+                link=link.strip(),
+                published=published.astimezone(timezone.utc),
+                summary=_text(entry.find(f"{_ATOM}summary")),
+                authors=[
+                    name.strip()
+                    for name in (a.findtext(f"{_ATOM}name") for a in entry.findall(f"{_ATOM}author"))
+                    if name
+                ],
+            )
+        )
+    return entries
+
+
+def _text(element: ET.Element | None) -> str:
+    # itertext() also covers type="xhtml" content, which nests child elements.
+    return "".join(element.itertext()).strip() if element is not None else ""
 
 
 def parse_youtube_atom(content: bytes) -> list[FeedEntry]:
