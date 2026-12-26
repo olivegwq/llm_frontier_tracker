@@ -1,5 +1,5 @@
-"""Daily run: fetch new posts/videos, optionally have Claude flag notable
-updates, write digests/YYYY-MM-DD.md (and digests/latest.md), update state.
+"""Daily run: fetch new posts, videos, lab blog entries and papers, optionally
+have Claude flag notable updates, write digests/YYYY-MM-DD.md (and digests/latest.md), update state.
 
 Usage: python -m tracker.main
 Env:   ANTHROPIC_API_KEY (optional — enables AI curation; without it the
@@ -14,8 +14,10 @@ import os
 import sys
 from datetime import datetime, timezone
 
-from .config import DIGEST_DIR, load_influencers
+from .config import DIGEST_DIR, load_influencers, load_sources
 from .digest import generate_digest, render_raw
+from .fetch_arxiv import fetch_arxiv_items
+from .fetch_labs import fetch_lab_items
 from .fetch_x import fetch_x_items
 from .fetch_youtube import fetch_youtube_items
 from .state import is_new, load_state, mark_seen, save_state
@@ -26,13 +28,19 @@ log = logging.getLogger(__name__)
 
 def main() -> int:
     influencers = load_influencers()
+    sources = load_sources()
     state = load_state()
 
     x_items, x_status = fetch_x_items(influencers, state)
     yt_items = fetch_youtube_items(influencers, state)
 
-    new_items = [i for i in x_items + yt_items if is_new(state, i.id)]
-    log.info("%d new items (of %d fetched)", len(new_items), len(x_items) + len(yt_items))
+    lab_items, lab_failures = fetch_lab_items(sources)
+    arxiv_items, arxiv_failures = fetch_arxiv_items(sources)
+    failures = lab_failures + arxiv_failures
+
+    fetched = lab_items + arxiv_items + x_items + yt_items
+    new_items = [i for i in fetched if is_new(state, i.id)]
+    log.info("%d new items (of %d fetched)", len(new_items), len(fetched))
 
     have_key = bool(os.environ.get("ANTHROPIC_API_KEY"))
     mode = "AI-curated" if have_key else "raw (no API key)"
@@ -40,8 +48,11 @@ def main() -> int:
     header = (
         f"# LLM Frontier Digest — {today}\n\n"
         f"_Sources: {len(new_items)} new items from "
-        f"{sum(1 for i in influencers if i.x)} X accounts ({x_status}) and "
-        f"{sum(1 for i in influencers if i.youtube)} YouTube channels. "
+        f"{sum(1 for i in influencers if i.x)} X accounts ({x_status}), "
+        f"{sum(1 for i in influencers if i.youtube)} YouTube channels, "
+        f"{len(sources.lab_feeds)} lab blogs and "
+        f"{len(sources.arxiv_topics)} arXiv topics. "
+        + (f"Could not fetch: {'; '.join(failures)}. " if failures else "") +
         f"Mode: {mode}._\n\n"
     )
 

@@ -1,0 +1,110 @@
+# Free sources that need no API key: official lab blogs and arXiv.
+# Edit freely — the tracker picks up changes on the next run.
+
+lab_feeds:
+  # Posts older than this are skipped even if never seen before. Longer than
+  # the X/YouTube window because many blogs stamp posts at midnight.
+  lookback_hours: 72
+
+  # Fields per feed:
+  #   name:      display name
+  #   url:       RSS or Atom feed
+  #   focus:     short tag shown in the digest
+  #   keywords:  optional; keep only posts whose title or summary has one of
+  #              these words (case-insensitive). Use it on broad feeds.
+  feeds:
+    # Frontier labs: every post
+    - name: OpenAI
+      url: https://openai.com/news/rss.xml
+      focus: LLM / OpenAI
+    - name: Google DeepMind
+      url: https://deepmind.google/blog/rss.xml
+      focus: LLM / Google DeepMind
+    # Anthropic publishes no RSS or Atom feed (checked 2026-12-26).
+
+    # Broader research blogs: filtered by keyword
+    - name: Google Research
+      url: https://research.google/blog/rss/
+      focus: AI research
+      keywords: &ai_keywords
+        - LLM
+        - language model
+        - foundation model
+        - generative
+        - GenAI
+        - Gemini
+        - agent
+        - agentic
+        - post-training
+        - fine-tuning
+        - reinforcement learning
+        - reasoning
+        - recommender
+        - recommendation
+        - ranking
+        - retrieval
+        - retriever
+        - personalization
+        - semantic ID
+        - embedding
+    - name: Microsoft Research
+      url: https://www.microsoft.com/en-us/research/feed/
+      focus: AI research
+      keywords: *ai_keywords
+    - name: Apple Machine Learning Research
+      url: https://machinelearning.apple.com/rss.xml
+      focus: AI research
+      keywords: *ai_keywords
+    - name: Hugging Face
+      url: https://huggingface.co/blog/feed.xml
+      focus: open models
+      keywords: *ai_keywords
+    - name: NVIDIA Developer
+      url: https://developer.nvidia.com/blog/feed
+      focus: LLM training / inference
+      keywords: *ai_keywords
+
+    # Recommender-system teams
+    - name: Meta Engineering (ML)
+      url: https://engineering.fb.com/category/ml-applications/feed/
+      focus: RecSys / ads ranking
+      keywords: *ai_keywords
+    - name: Netflix Tech Blog
+      url: https://netflixtechblog.com/feed
+      focus: RecSys / applied ML
+      keywords: *ai_keywords
+    - name: Pinterest Engineering
+      url: https://medium.com/feed/pinterest-engineering
+      focus: RecSys / applied ML
+      keywords: *ai_keywords
+    - name: Spotify Research
+      url: https://research.atspotify.com/feed
+      focus: RecSys research
+    - name: Spotify Engineering
+      url: https://engineering.atspotify.com/feed
+      focus: RecSys / applied ML
+      keywords: *ai_keywords
+
+arxiv:
+  # Papers show up in the API days after submission, longer over weekends.
+  lookback_hours: 120
+
+  # Fields per topic:
+  #   name:       display name
+  #   query:      arXiv API search_query, see
+  #               https://info.arxiv.org/help/api/user-manual.html
+  #   max_items:  how many of the newest matches to look at per run
+  # A paper matching several topics is listed once, under the first.
+  topics:
+    - name: Recommender systems
+      query: 'cat:cs.IR AND (ti:recommendation OR ti:recommender OR ti:recommendations OR ti:ranking)'
+      max_items: 8
+    - name: Post-training
+      query: '(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND (ti:"post-training" OR ti:RLHF OR ti:GRPO OR ti:"preference optimization" OR ti:"reward model" OR ti:"reward models") AND (abs:LLM OR abs:LLMs OR abs:"language model" OR abs:"language models") ANDNOT ti:quantization'
+      max_items: 8
+    - name: LLM agents
+      query: '(cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND (ti:agent OR ti:agents OR ti:agentic) AND (abs:LLM OR abs:"language model" OR abs:"language models")'
+      max_items: 8
+    - name: LLM training and reasoning
+      query: '(cat:cs.CL OR cat:cs.LG) AND (ti:LLM OR ti:LLMs OR ti:"language model" OR ti:"language models") AND (ti:reasoning OR ti:pretraining OR ti:"pre-training" OR ti:"scaling laws" OR ti:"mixture-of-experts" OR ti:"LLM inference" OR ti:"long-context" OR ti:"reinforcement learning")'
+      max_items: 8

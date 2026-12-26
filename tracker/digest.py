@@ -20,7 +20,8 @@ SYSTEM_PROMPT = """\
 You are an analyst tracking the frontier of LLMs, artificial intelligence,
 machine learning, and recommender systems. Each day you receive raw posts
 (X.com) and video uploads (YouTube) from a curated list of top researchers,
-lab leaders, and educators in these fields.
+lab leaders, and educators in these fields, plus official lab blog posts
+([lab] items) and new papers ([arxiv] items, title and abstract).
 
 Your job is to identify what is NOTABLE for the industry and discard the rest.
 Notable means things like: new model releases or benchmarks, significant
@@ -35,7 +36,7 @@ Write a markdown digest with exactly this structure:
 ## Top stories
 The 3-7 most significant updates, most important first. For each:
 a bold one-line headline, then 1-3 sentences explaining what happened and
-why it matters to the industry, then a "Source:" line linking the post/video
+why it matters to the industry, then a "Source:" line linking the item
 with the author's name.
 
 ## Also worth noting
@@ -98,12 +99,17 @@ def render_raw(items: list[Item]) -> str:
         "> No `ANTHROPIC_API_KEY` set — showing the raw scrape without AI "
         "curation. Add the secret to get notable-updates summaries.\n",
     ]
-    source_labels = {"x": "X / Twitter", "youtube": "YouTube"}
+    source_labels = {
+        "lab": "Lab blogs",
+        "arxiv": "arXiv papers",
+        "x": "X / Twitter",
+        "youtube": "YouTube",
+    }
     by_source: dict[str, list[Item]] = defaultdict(list)
     for item in items:
         by_source[item.source].append(item)
 
-    for source in ("x", "youtube"):
+    for source in source_labels:
         bucket = by_source.get(source)
         if not bucket:
             continue
@@ -114,7 +120,7 @@ def render_raw(items: list[Item]) -> str:
         for author in sorted(by_author):
             entries = sorted(by_author[author], key=lambda i: i.published_at, reverse=True)
             focus = entries[0].focus
-            lines.append(f"### {author} — {focus}\n")
+            lines.append(f"### {author} — {focus}\n" if focus else f"### {author}\n")
             for item in entries:
                 headline = item.text.strip().splitlines()[0] if item.text.strip() else "(no text)"
                 stamp = item.published_at.strftime("%Y-%m-%d %H:%M UTC")

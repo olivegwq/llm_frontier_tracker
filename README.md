@@ -12,10 +12,15 @@ Every day a GitHub Actions job:
 1. **Scrapes X.com posts** from each influencer (official X API v2 when a
    bearer token is configured; best-effort Nitter RSS fallback otherwise).
 2. **Pulls YouTube channel updates** via channel RSS feeds (no API key needed).
-3. **Asks Claude (`claude-opus-4-8`) to identify the notable updates** for the
+3. **Reads official lab blogs** (OpenAI, Google DeepMind, Google Research,
+   Microsoft, Apple, NVIDIA, Hugging Face, and the Meta, Netflix, Pinterest and
+   Spotify teams) via their RSS/Atom feeds (no API key needed).
+4. **Finds new arXiv papers** on recommender systems, post-training, LLM agents,
+   and LLM training and reasoning via the arXiv API (no API key needed).
+5. **Asks Claude (`claude-opus-4-8`) to identify the notable updates** for the
    industry — model releases, significant papers, product launches, policy
    moves — and discard the noise. _Skipped when no API key is set (see below)._
-4. **Commits a markdown digest** to [`digests/`](digests/) —
+6. **Commits a markdown digest** to [`digests/`](digests/) —
    `digests/YYYY-MM-DD.md` plus a rolling `digests/latest.md`.
 
 ## The API key is optional
@@ -23,7 +28,7 @@ Every day a GitHub Actions job:
 - **With `ANTHROPIC_API_KEY` set** — Claude curates the scrape into a
   notable-updates digest (top stories, smaller items, themes).
 - **Without it** — the tracker still scrapes daily and writes a *raw* digest:
-  every new post/video grouped by source and author, newest first, with no AI
+  every new item grouped by source and author, newest first, with no AI
   filtering. Completely free; the digest header shows `Mode: raw (no API key)`.
 
 Note: an **Anthropic API key is billed separately from a Claude Pro/Max
@@ -52,6 +57,8 @@ export X_BEARER_TOKEN=...             # optional
 python -m tracker.main
 ```
 
+Run the offline tests with `python -m unittest`.
+
 ## Customizing the roster
 
 Edit [`config/influencers.yaml`](config/influencers.yaml). Each entry takes a
@@ -59,9 +66,20 @@ Edit [`config/influencers.yaml`](config/influencers.yaml). Each entry takes a
 (handle, no `@`) and `youtube` (handle, no `@`) fields. YouTube handles are
 resolved to channel IDs automatically and cached in `data/state.json`.
 
+## Customizing lab blogs and arXiv topics
+
+Edit [`config/sources.yaml`](config/sources.yaml). Each lab feed takes a `name`,
+a `url`, a `focus` tag, and optional `keywords` that filter a broad blog. Each
+arXiv topic takes a `name`, a `query`
+([syntax](https://info.arxiv.org/help/api/user-manual.html)), and `max_items`,
+the number of newest matches read per run; matches beyond that are not listed.
+
+A source that fails is skipped and named in the digest header under
+"Could not fetch". Anthropic has no RSS or Atom feed, so it is not covered.
+
 ## How deduplication works
 
 `data/state.json` stores the IDs of items already digested (plus resolved
 YouTube channel / X user IDs). The workflow commits it after each run, so an
-item is only ever analyzed once. Items older than 36 hours are skipped even
-if unseen, so a stalled job can't dump weeks of backlog into one digest.
+item is only ever analyzed once. Items older than 36 hours (72 for
+lab blogs and 120 for arXiv, set in `config/sources.yaml`) are skipped even if unseen, so a stalled job can't dump weeks of backlog into one digest.

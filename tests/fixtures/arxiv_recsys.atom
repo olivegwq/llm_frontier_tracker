@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/cfrFcdq5BxspTdnYcyXDAxUj+Wk</id>
+  <title>arXiv Query: search_query=cat:cs.IR AND ti:recommendation&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-12-26T20:08:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.IR+AND+ti:recommendation&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>7043</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41137v1</id>
+    <title>Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation</title>
+    <updated>2026-12-24T15:37:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.41137v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41137v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T15:37:35Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Fengshi Zhang</name>
+    </author>
+    <author>
+      <name>Cong Xu</name>
+    </author>
+    <author>
+      <name>Xiyan Ding</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40566v1</id>
+    <title>Generalizable Generative Recommendation with Relationship-Aware Code Indices</title>
+    <updated>2026-12-24T08:22:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.40566v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40566v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T08:22:32Z</published>
+    <arxiv:comment>11 pages, 5 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jujia Zhao</name>
+    </author>
+    <author>
+      <name>Xinyu Lin</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <author>
+      <name>Zhaochun Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38501v1</id>
+    <title>Adaptive Calibration for Reliable Recommendations</title>
+    <updated>2026-12-23T07:41:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.38501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern recommender systems are typically trained offline and deployed with parameters held fixed between periodic refreshes, yet user behavior can evolve substantially during deployment. This can cause ranking utility to degrade over time and makes it difficult to provide formal guarantees about recommendation quality. We propose CARE, an adaptive calibration framework that wraps an arbitrary backbone recommender and outputs variable-size recommendation sets with finite-sample performance guarantees over interaction streams. CARE combines (i) a loss-based monitoring module that localizes behavioral changes and triggers threshold recalibration, and (ii) an online aggregation rule that promotes compact recommendation sets by dynamically reweighting candidate set predictors. We provide theoretical results establishing finite-sample guarantees for utility-based risk control and bounds on the expected set size relative to the best constituent predictor. Experiments across multiple datasets and backbone models demonstrate that CARE improves robustness and maintains compact recommendation sets while preserving the desired statistical guarantees.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T07:41:50Z</published>
+    <arxiv:comment>33 pages, 5 figures, 15 tables. Published at ICML 2026 as "CARE: Adaptive Calibration for Reliable Recommendations" (https://proceedings.mlr.press/v306/bisht26b.html)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 8340-8372 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Nitin Bisht</name>
+    </author>
+    <author>
+      <name>Huan Huo</name>
+    </author>
+    <author>
+      <name>Xiuwen Gong</name>
+    </author>
+    <author>
+      <name>Guandong Xu</name>
+    </author>
+  </entry>
+</feed>
