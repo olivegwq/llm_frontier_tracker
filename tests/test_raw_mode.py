@@ -11,7 +11,7 @@ from unittest import mock
 
 from tracker import main as main_module
 from tracker import state as state_module
-from tracker.config import Influencer
+from tracker.config import Influencer, Sources
 from tracker.digest import render_raw
 from tracker.items import Item
 
@@ -72,6 +72,7 @@ class NoKeyRunTest(unittest.TestCase):
             mock.patch.dict(sys.modules, {"anthropic": None}),  # import would fail
             mock.patch.object(main_module, "DIGEST_DIR", self.digests),
             mock.patch.object(main_module, "load_influencers", return_value=ROSTER),
+            mock.patch.object(main_module, "load_sources", return_value=Sources([], [])),
             mock.patch.object(main_module, "load_state",
                               side_effect=lambda: state_module.load_state(path)),
             mock.patch.object(main_module, "save_state",
