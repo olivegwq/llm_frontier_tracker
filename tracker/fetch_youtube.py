@@ -21,7 +21,10 @@ log = logging.getLogger(__name__)
 
 _FEED_URL = "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
 _HANDLE_URL = "https://www.youtube.com/@{handle}"
-_CHANNEL_ID_RE = re.compile(r'"channelId":"(UC[\w-]{22})"')
+# The canonical link is the page's own channel. Other channel IDs on the page,
+# such as "channelId" values, can belong to featured channels.
+_CHANNEL_ID_RE = re.compile(
+    r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"')
 _HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; llm-frontier-tracker/1.0)"}
 
 
@@ -36,7 +39,7 @@ def resolve_channel_id(handle: str, cache: dict[str, str]) -> str | None:
         return None
     match = _CHANNEL_ID_RE.search(resp.text)
     if not match:
-        log.warning("No channelId found on page for @%s", handle)
+        log.warning("No canonical channel link on page for @%s", handle)
         return None
     cache[handle] = match.group(1)
     return cache[handle]
