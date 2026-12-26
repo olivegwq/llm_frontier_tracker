@@ -52,6 +52,8 @@ export X_BEARER_TOKEN=...             # optional
 python -m tracker.main
 ```
 
+Run the offline tests with `python -m unittest`.
+
 ## Customizing the roster
 
 Edit [`config/influencers.yaml`](config/influencers.yaml). Each entry takes a
