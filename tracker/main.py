@@ -69,7 +69,13 @@ def main() -> int:
 
     DIGEST_DIR.mkdir(parents=True, exist_ok=True)
     content = header + body + "\n"
-    (DIGEST_DIR / f"{today}.md").write_text(content)
+    today_path = DIGEST_DIR / f"{today}.md"
+    if today_path.exists():
+        # A delayed cron run can land on the same UTC day as the next one. The
+        # earlier items are already marked seen, so overwriting would lose them.
+        earlier = today_path.read_text()
+        content = f"{content}\n---\n\n{earlier}" if new_items else earlier
+    today_path.write_text(content)
     (DIGEST_DIR / "latest.md").write_text(content)
     log.info("Wrote digests/%s.md", today)
     return 0
