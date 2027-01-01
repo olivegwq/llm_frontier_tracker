@@ -1,58 +1,60 @@
-# LLM Frontier Digest — 2026-12-31
+# LLM Frontier Digest — 2027-01-01
 
-_Sources: 25 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN secret (paid X API plan) for reliable X coverage; Nitter fallback returned nothing), 11 YouTube channels, 12 lab blogs and 4 arXiv topics. Mode: raw (no API key)._
+_Sources: 29 new items from 25 X accounts (unavailable — set the X_BEARER_TOKEN secret (paid X API plan) for reliable X coverage; Nitter fallback returned nothing), 11 YouTube channels, 12 lab blogs and 4 arXiv topics. Mode: raw (no API key)._
 
 > No `ANTHROPIC_API_KEY` set — showing the raw scrape without AI curation. Add the secret to get notable-updates summaries.
-
-## Lab blogs
-
-### Hugging Face — open models
-
-- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — 2026-12-30 00:00 UTC
 
 ## arXiv papers
 
 ### LLM agents
 
-- [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](https://arxiv.org/abs/2612.49102) — 2026-12-30 18:47 UTC · Weibo Li, Xiyang Hu
-- [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) — 2026-12-30 18:24 UTC · Zihan Chen, Di Zhu, Zixuan Li et al.
-- [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](https://arxiv.org/abs/2612.48936) — 2026-12-30 17:33 UTC · Tzu-Chun Chen, Sibtain Hamayun, Ping Hou et al.
-- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](https://arxiv.org/abs/2612.48894) — 2026-12-30 17:14 UTC · Tangtangfang Fang
-- [What Must an Agent Remember to Undo Its Work?](https://arxiv.org/abs/2612.48887) — 2026-12-30 17:10 UTC · Tianyi Huang, Christopher Gao, Suri Li et al.
-- [SkyCUA: Towards Real-Time Computer-Use Agents](https://arxiv.org/abs/2612.48821) — 2026-12-30 16:41 UTC · Yuhan Guo, Pengfei Wang, Qiankun Shi et al.
-- [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://arxiv.org/abs/2612.48633) — 2026-12-30 15:23 UTC · Zhixiang Wei, Yongxiang Hua, Yunhang Shen et al.
-- [Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System](https://arxiv.org/abs/2612.48596) — 2026-12-30 15:02 UTC · Jinwoo Park, Hyunjoon Cho, Eunjin Baek et al.
+- [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184) — 2026-12-31 18:57 UTC · Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al.
+- [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061) — 2026-12-31 18:17 UTC · Lunjun Zhang, Jimmy Ba
+- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](https://arxiv.org/abs/2612.51000) — 2026-12-31 17:52 UTC · Haoran Luo, Yifan Zhu, Mohan Zhu et al.
+- [Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents](https://arxiv.org/abs/2612.50913) — 2026-12-31 17:06 UTC · Gaole He, Yifan Zhang, Tianle Ren et al.
+- [To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents](https://arxiv.org/abs/2612.50894) — 2026-12-31 16:57 UTC · Qiang Ma, Zhiyuan Wang, Ziyuan Qin et al.
+- [FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation](https://arxiv.org/abs/2612.50755) — 2026-12-31 15:54 UTC · Loris Bergeron, Jérôme François, Radu State et al.
+- [Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks](https://arxiv.org/abs/2612.50677) — 2026-12-31 15:16 UTC · Satanu Ghosh, Collin Holgate, Neal R. Brodnik et al.
+- [What Aggregate Accuracy Hides in Multimodal Agent Memory](https://arxiv.org/abs/2612.50504) — 2026-12-31 13:48 UTC · Congwen Liang, Quan Zhou, Yaoyu Jiang et al.
 
 ### LLM training and reasoning
 
-- [Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits](https://arxiv.org/abs/2612.48564) — 2026-12-30 14:48 UTC · Rongzheng Wang, Shihao He, Yunqiao Zhang et al.
-- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](https://arxiv.org/abs/2612.48404) — 2026-12-30 13:07 UTC · Zida Liang, Shuhang Chen, Wencai Ye et al.
-- [Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior](https://arxiv.org/abs/2612.48125) — 2026-12-30 09:53 UTC · Duo Zhang, Zhehui Yin, Jianyu Sun et al.
-- [Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks](https://arxiv.org/abs/2612.48121) — 2026-12-30 09:52 UTC · Longchao Da, Yuying Wang, Peiyang Hong et al.
-- [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) — 2026-12-30 07:00 UTC · Yan Jiang, Yanran Tang, Sirui Tang et al.
-- [Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning](https://arxiv.org/abs/2612.47471) — 2026-12-29 23:25 UTC · Abdelrahman Abdallah, Mohammed Ali, Amit Agarwal et al.
+- [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](https://arxiv.org/abs/2612.51117) — 2026-12-31 18:41 UTC · Zixiang Xu, Yuyang Peng, Chenxiao Yu et al.
+- [Understanding the Principles and Techniques of Efficient LLM Inference](https://arxiv.org/abs/2612.51084) — 2026-12-31 18:28 UTC · Zhenyu Wang, Shahriar Nirjon
+- [Splice: Vision-Language Models Share Perception, Not Reasoning](https://arxiv.org/abs/2612.50862) — 2026-12-31 16:44 UTC · Qiang Zhou, Heng Zhang, Jingtong Hu
+- [A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction](https://arxiv.org/abs/2612.50359) — 2026-12-31 12:20 UTC · Hao Wu, Hongtai Jing, Tao Shen et al.
+- [EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers](https://arxiv.org/abs/2612.50328) — 2026-12-31 12:01 UTC · Arnab Sanyal, Sandeep P. Chinchali, Gourav Datta
+- [Activation Programming for Reasoning Repair in Language Models](https://arxiv.org/abs/2612.50108) — 2026-12-31 09:14 UTC · Hongliang Liu, Hongnian Huang, Tung-Ling Li
+- [Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning](https://arxiv.org/abs/2612.49984) — 2026-12-31 07:37 UTC · Xiaokai Wei
+- [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://arxiv.org/abs/2612.49973) — 2026-12-31 07:26 UTC · Cai Xu, Zheyuan Yang, Yilun Zhao
 
 ### Post-training
 
-- [Reprise: Adapting Post-Trained Reasoning Language Models for Looping](https://arxiv.org/abs/2612.48999) — 2026-12-30 18:00 UTC · Miles Williams, Rui Li, Young D. Kwon et al.
-- [How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization](https://arxiv.org/abs/2612.48333) — 2026-12-30 12:14 UTC · Matea Lukić, Sandro Radovanović
-- [Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes](https://arxiv.org/abs/2612.48056) — 2026-12-30 09:12 UTC · David Rohde
-- [Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?](https://arxiv.org/abs/2612.47345) — 2026-12-29 20:46 UTC · Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.
+- [Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement](https://arxiv.org/abs/2612.49343) — 2026-12-30 20:52 UTC · Henry Yuan
 
 ### Recommender systems
 
-- [CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation](https://arxiv.org/abs/2612.48366) — 2026-12-30 12:35 UTC · Pinbo Wang, Zhijie Lai, Yimei Zhang et al.
-- [Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation](https://arxiv.org/abs/2612.48268) — 2026-12-30 11:28 UTC · Siran Chen, Songming Zhang, Yunqi Mi et al.
+- [WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459) — 2026-12-31 13:21 UTC · Hongxu Ma, Hanchen Yang, Chenghou Jin et al.
+- [LaMR: Latent Memory for Long-Horizon Recommendation Agents](https://arxiv.org/abs/2612.50101) — 2026-12-31 09:08 UTC · Chengliang Liu, Haohao Qu, Wenqi Fan et al.
+- [Eliciting User Intent through Adaptive Multiple-Choice Questions for Interactive Recommendation](https://arxiv.org/abs/2612.49707) — 2026-12-31 03:48 UTC · Jujia Zhao, Ruihao Yu, Xin Xin et al.
+- [From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations](https://arxiv.org/abs/2612.49494) — 2026-12-30 23:45 UTC · Xi Chu
 
 ## YouTube
 
+### Lex Fridman — AI interviews
+
+- [AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508](https://www.youtube.com/watch?v=NljjYWP_4g0) — 2026-12-31 23:18 UTC
+
 ### Machine Learning Street Talk — ML interviews
 
-- [Wrong Reasoning Beat Right Reasoning — Subbarao Kambhampati](https://www.youtube.com/shorts/o7fdin8w5jw) — 2026-12-31 07:31 UTC
-- [Matching Pictures and Words Without a Single Pair — Phillip Isola](https://www.youtube.com/shorts/9J_u7Z03zeo) — 2026-12-31 07:28 UTC
-- [The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy](https://www.youtube.com/shorts/qaJI9B_rcsg) — 2026-12-31 06:45 UTC
+- [I Thought I Was Too Stupid for the Literature — Kevin Buzzard](https://www.youtube.com/shorts/L2W1UTsddKs) — 2027-01-01 15:00 UTC
+- [Even the Whole Universe Runs Out — Adam Becker](https://www.youtube.com/shorts/GTzSRg32UQQ) — 2027-01-01 15:00 UTC
+- [Learning to Be a Lobster — Stefania Druga](https://www.youtube.com/shorts/NuBl1JfeysE) — 2027-01-01 14:59 UTC
+- [Stefania Druga: Draw a Square with Your Body](https://www.youtube.com/shorts/cRAcynP5T2s) — 2027-01-01 14:59 UTC
+- [Why Vision and Language Models Converge on One Reality — Phillip Isola](https://www.youtube.com/watch?v=4WIcjTNSbVw) — 2027-01-01 13:21 UTC
+- [The Bent-Wire Antenna That Beat the Human Design — Sebastian Risi](https://www.youtube.com/shorts/TzuMMDc9zqk) — 2027-01-01 04:49 UTC
 
-### Two Minute Papers — AI research explainers
+### swyx — AI engineering / Latent Space
 
-- [What Anthropic Just Slipped Onto Your Computer](https://www.youtube.com/watch?v=wcggb08BiX4) — 2026-12-31 10:15 UTC
+- [Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)](https://www.youtube.com/watch?v=yqnEXp6Zsi0) — 2026-12-31 23:48 UTC
 
